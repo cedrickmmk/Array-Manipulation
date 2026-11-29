@@ -1,10 +1,11 @@
 // Task 1: Array Manipulation Basics
 
+let shoppingList = [];
 
 let itemInput = document.getElementById("item-input");
 let addItemBtn = document.getElementById("add-btn");
 let removeItemBtn = document.getElementById("remove-btn");
-let shoppingList = document.getElementById("shopping-List");
+let shoppingListEl = document.getElementById("shoppingList");
 
 addItemBtn.addEventListener("click", () => {
   
@@ -27,4 +28,4 @@ function displayList(){
     for (let i = 0; i < shoppingList.clientHeight; i++){
         console.log(shoppingList)
     }
-} 
+}   shoppingList
