@@ -33,5 +33,5 @@ One challenge was handling case sensitivity so that searching for `"apple"` woul
 To make the app more user-friendly, I would connect the `filterItems()` function to a live search bar on the webpage so users can see filtered results as they type instead of only in the console. I would also add support for pressing the **Enter** key to submit items, individual delete buttons next to each item, and `localStorage` so the shopping list stays saved after refreshing the page.
 
 ## Author
--**cedrick Mbuyamba**
+-**Cedrick Mbuyamba**
 
